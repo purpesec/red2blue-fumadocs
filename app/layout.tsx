@@ -1,7 +1,12 @@
-import { Inter, Noto_Sans_Mono } from 'next/font/google';
+import { Inter, Noto_Sans_Mono, Space_Grotesk } from 'next/font/google';
 import { Provider } from '@/components/provider';
 import type { Metadata } from 'next';
 import './global.css';
+
+const spaceGrotesk = Space_Grotesk({
+  subsets: ['latin'],
+  variable: '--font-display',
+});
 
 const inter = Inter({
   subsets: ['latin'],
@@ -25,8 +30,12 @@ export const metadata: Metadata = {
 
 export default function Layout({ children }: LayoutProps<'/'>) {
   return (
-    <html lang="es" className={`${inter.variable} ${notoMono.variable}`} suppressHydrationWarning>
-      <body className="flex flex-col min-h-screen font-sans">
+    <html
+      lang="es"
+      className={`${spaceGrotesk.variable} ${inter.variable} ${notoMono.variable}`}
+      suppressHydrationWarning
+    >
+      <body className="flex flex-col min-h-screen font-sans antialiased">
         <Provider>{children}</Provider>
       </body>
     </html>

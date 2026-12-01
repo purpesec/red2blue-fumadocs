@@ -1,0 +1,12 @@
+{
+  "title": "Ruta Red2Blue",
+  "pages": [
+    "index",
+    "fundamentos",
+    "red-team-operations",
+    "blue-team-operations",
+    "analisis-de-malware",
+    "writeups",
+    "labs"
+  ]
+}
